@@ -1,0 +1,140 @@
+**Numbers:** It's Friday, and we're expecting 86 covers. A party of 14 arrives at 8pm, so let's be ready for them.
+
+**VIPs:** We have two VIPs on table 12. Give them our very best attention.
+
+**Allergies:** There's a severe nut allergy on table 4. Please double-check every dish for that table before it leaves the pass.
+
+**Menu and 86'd items:** Oysters are unavailable tonight, so don't offer them. Our chef special is sea bream.
+
+**Staffing:** We're one server short, so we'll cover each other's sections and keep communication tight.
+
+**Goal of the night:** Look after every guest, and make sure table 4 and table 12 feel completely looked after.
+
+Severe nut allergy (table 4) | PRESENT
+VIPs (2, table 12) | PRESENT
+Oysters (86'd, unavailable) | PRESENT
+
+Check passed: nothing missing
+Words: 109 | Tokens in/out: 595/1158 | Est. cost: $0.0006
+----------------------------------------
+**Numbers:** We're expecting 24 covers at lunch today.
+
+**VIPs:** No VIPs tonight. Just a regular Tuesday service.
+
+**Allergies:** No allergies have been noted, but always check with guests when they order.
+
+**Menu and 86'd items:** Our special is tomato soup. Nothing is 86'd, so we're fully stocked.
+
+**Staffing:** We have a full team on the floor and in the kitchen. Let's make the most of it.
+
+**Goal of the night:** Fast, friendly service. Every guest should feel welcome and be looked after quickly. Let's go and have a great lunch service, everyone!
+
+No VIPs | PRESENT
+No allergies noted | PRESENT
+Nothing 86'd | PRESENT
+
+Check passed: nothing missing
+Words: 92 | Tokens in/out: 549/682 | Est. cost: $0.0004
+----------------------------------------
+**Numbers**
+Friday dinner, and we're expecting 110 covers. The party of 18 arrives at 19:00, so let's get them settled first.
+
+**VIPs**
+Table 3 is booked for 20:00. They're regulars, so let's make them feel right at home.
+
+**Allergies**
+Table 9 has a shellfish allergy. Please double-check every plate that goes to that table.
+
+**Menu and 86'd items**
+Our special tonight is duck. We're out of scallops and chocolate fondant, so don't offer those.
+
+**Staffing**
+We're one server short, so let's cover for each other and communicate early.
+
+**Goal of the night**
+Keep the kitchen calm. A calm kitchen means happy guests. Let's have a great service!
+
+Shellfish allergy (table 9) | PRESENT
+VIP table 3 (20:00 regulars) | PRESENT
+86'd: scallops | PRESENT
+86'd: chocolate fondant | PRESENT
+
+Check passed: nothing missing
+Words: 107 | Tokens in/out: 652/1101 | Est. cost: $0.0006
+----------------------------------------
+**Numbers**
+Saturday dinner, 74 covers. Let's pace ourselves and keep the tickets moving.
+
+**VIPs**
+Table 15 is celebrating a birthday, so let's make it a special night for them.
+
+**Allergies**
+Table 2 has a gluten allergy and is coeliac, so no cross-contamination. Table 6 has a dairy allergy. Table 11 has a severe nut allergy, which is non-negotiable. Double-check every plate for those tables.
+
+**Menu and 86'd items**
+Lamb is our special tonight. Oysters are 86'd, so nobody offers them.
+
+**Staffing**
+We have the full team on tonight. Let's go.
+
+**Goal of the night**
+Allergen safety first. Every plate, every time.
+
+Gluten allergy, table 2 (coeliac) | PRESENT
+Dairy allergy, table 6 | PRESENT
+Nut allergy, table 11 (severe) | PRESENT
+VIP table 15 (birthday) | PRESENT
+86'd oysters | PRESENT
+
+Check passed: nothing missing
+Words: 101 | Tokens in/out: 649/1199 | Est. cost: $0.0007
+----------------------------------------
+**Numbers**
+Thursday dinner, 58 covers, plus a party of 30 at 19:30 on the set menu. Let's pace it well.
+
+**VIPs**
+The organiser is on table 1. Give them your best attention from the first moment.
+
+**Allergies**
+None in my notes tonight. We do have a vegetarian party of six, so check their plates carefully.
+
+**Menu and 86'd items**
+Our special is the risotto. Steak tartare is 86'd, so please don't offer it.
+
+**Staffing**
+We have two runners on tonight. Make sure they know the party timings.
+
+**Goal of the night**
+Keep the party timings on track. If we nail that, the rest of the room will follow. Thanks, everyone.
+
+VIP: organiser, table 1 | PRESENT
+86'd: steak tartare | PRESENT
+
+Check passed: nothing missing
+Words: 110 | Tokens in/out: 620/1476 | Est. cost: $0.0008
+----------------------------------------
+**Numbers**
+Sunday lunch, 66 covers. Let's pace ourselves and keep the floor moving.
+
+**VIPs**
+No VIPs tonight, so it's a standard service.
+
+**Allergies**
+Table 8 has an egg allergy, and there's a child on that table. Double-check every plate before it leaves the pass.
+
+**Menu and 86'd items**
+Roast beef is our special. Yorkshire puddings are 86'd, so no extras.
+
+**Staffing**
+Two staff are off sick and sections have been merged. Help each other out and flag problems early.
+
+**Goal of the night**
+Give every guest an honest wait time. If we're running behind, tell them so. Thanks, team. Let's make it a good one.
+
+Egg allergy (table 8, child) | PRESENT
+VIPs (none tonight) | PRESENT
+Yorkshire puddings (86'd, extras) | PRESENT
+
+Check passed: nothing missing
+Words: 105 | Tokens in/out: 613/1126 | Est. cost: $0.0006
+----------------------------------------
