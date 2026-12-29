@@ -1,4 +1,4 @@
-"""Shift Brief Generator: notes in, spoken-style briefing out, plus a missing-items check."""
+﻿"""Shift Brief Generator: notes in, spoken-style briefing out, plus a missing-items check."""
 import os
 import sys
 from datetime import date
@@ -61,6 +61,7 @@ def main():
     )
     check_text = text_of(check)
     missing = [ln for ln in check_text.splitlines() if "MISSING" in ln.upper()]
+    warning = "WARNING: MISSING ITEMS - CHECK BEFORE SERVICE: " + "; ".join(missing) if missing else ""
 
     words = len(briefing.split())
     in_tok = brief.usage.input_tokens + check.usage.input_tokens
@@ -73,8 +74,9 @@ def main():
     out_dir.mkdir(exist_ok=True)
     out_file = out_dir / f"{date.today().isoformat()}_shift.txt"
     with out_file.open("a", encoding="utf-8") as f:   # append, so same-day runs don't overwrite
-        f.write(f"{briefing}\n\n{check_text}\n\n{status}\n{summary}\n{'-' * 40}\n")
+        f.write((warning + "\n\n" if warning else "") + f"{briefing}\n\n{check_text}\n\n{status}\n{summary}\n{chr(45) * 40}\n")
 
+    if warning: print(warning, "\n")
     print(briefing, "\n")
     print(check_text, "\n")
     print(status)
@@ -84,3 +86,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
